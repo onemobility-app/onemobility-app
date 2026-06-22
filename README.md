@@ -1,16 +1,18 @@
-## Hi there 👋
+# One Mobility — App Distribution
 
-<!--
-**onemobility-app/onemobility-app** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+This repository hosts the official Android release builds (APK) of the **One Mobility**
+rider app. It exists purely as a download host for direct installs and the app's
+built-in updater — it does not contain application source code.
 
-Here are some ideas to get you started:
+## Download the app
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Get the latest build from the **[Releases](https://github.com/onemobility-app/onemobility-app/releases/latest)** page.
+
+1. Download `app-release.apk`.
+2. When Android asks, allow **"install unknown apps"** for your browser (one-time).
+3. Open the APK to install. Existing installs update in place.
+
+## About
+
+One Mobility — electric two-wheeler rentals. Learn more at
+**[onemobility.in](https://onemobility.in)**.
